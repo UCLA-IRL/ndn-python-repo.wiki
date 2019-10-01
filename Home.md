@@ -113,5 +113,3 @@ Clients can fetch Data packets stored in NDN-Repo using ordinary Interests.
 #### TCP Bulk Insertion Protocol
 
 NDN-Repo listens on port 6367. Clients can establish a TCP connection, and transfer multiple Data packets over this connection.
-
-### Example Clients
