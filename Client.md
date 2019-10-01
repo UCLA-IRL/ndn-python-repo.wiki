@@ -4,11 +4,13 @@ The Client is a logical entity that can communicate commands to the repo for ord
 ### A: Commands
 In particular, the Client can use command interests for the following commands:
 
-- a: putfile: The client can send a command interest to the repo, which will then fetch a particular file (which can, of course, be larger than a data packet) and store it in the repo. Notably, this requires the name of the repo, the path to the input file, and the name used to store the file at the repo. Optionally, one can include a start_block_id, which will otherwise default to 0 and stretch to the number of packets that the file was transmitted in. 
+- a: insert: The client can send a command interest to the repo, which will then fetch a particular file (which can, of course, be larger than a data packet) and store it in the repo. Notably, this requires the name of the repo, the path to the input file, and the name used to store the file at the repo. Optionally, one can include a start_block_id, which will otherwise default to 0 and stretch to the number of packets that the file was transmitted in. 
 
 - b: delete: The client can send a delete command (interest) that instructs the repo to delete all data within a certain range of blocks (for a certain data prefix). This also returns a status code and a randomly generated process_id which identifies this delete process. This process_id is then used in the delete check command, which returns a status code. 
 
 - c: TCP Bulk Insertion Protocol — Additionally, the client can use the TCP Bulk Insertion Protocol. NDN-Repo listens on port 6367. Clients can establish a TCP connection, and transfer multiple Data packets over this connection.
+
+All of these are detailed in greater detail (e.g. with all parameters) in [the home page] (https://github.com/JonnyKong/NDN-Repo/wiki)
 
 ### B: Retrieving data
 Getting packets: The client can fetch Data packets stored in the repo using ordinary interests. 
