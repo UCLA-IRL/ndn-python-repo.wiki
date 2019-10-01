@@ -4,7 +4,7 @@ NDN-Repo is an implementation of a Named Data Networking data repository (Repo),
 
 ### NDN-Repo Server
 
-#### Commands Interests and Responses
+#### Commands Interests and Response Parameter Format
 
 NDN-Repo interacts with clients using [command Interests](https://redmine.named-data.net/projects/nfd/wiki/Command_Interests). NDN-Repo's command interests contains parameters as a ProtoBuf object:
 
@@ -49,6 +49,8 @@ Repo's returned status code have the following definitions:
 403: Malformed Command
 404: No such insertion/deletion is in progress
 ```
+
+#### Command API
 
 There are 4 types of command interest used:
 
@@ -108,5 +110,8 @@ There are 4 types of command interest used:
 
 Clients can fetch Data packets stored in NDN-Repo using ordinary Interests.
 
-### Example Clients
+#### TCP Bulk Insertion Protocol
 
+NDN-Repo listens on port 6367. Clients can establish a TCP connection, and transfer multiple Data packets over this connection.
+
+### Example Clients
