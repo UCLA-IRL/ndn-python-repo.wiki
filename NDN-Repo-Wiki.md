@@ -62,9 +62,9 @@ There are 4 types of command interest used:
 
   The following parameters are used in the Insert command:
 
-  * `repo_command_parameter.name`: Data prefix to insert
-  * `repo_command_parameter.start_block_id`: Fetch sequential data starting from `start_block_id`. If `start_block_id` is not present, it is set to 0
-  * `repo_command_parameter.end_block_id`: Fetch sequential data until `end_block_id`. If `end_block_id` is not present, fetch continuously until number of failures exceeds a threshold
+  * `name`: Data prefix to insert
+  * `start_block_id`: Fetch sequential data starting from `start_block_id`. If `start_block_id` is not present, it is set to 0
+  * `end_block_id`: Fetch sequential data until `end_block_id`. If `end_block_id` is not present, fetch continuously until number of failures exceeds a threshold
 
   After NDN-Repo receives an Insert command, it will send back a response carrying a status code, along with a randomly generated `process_id` which identifies this insert process.
 
@@ -88,9 +88,9 @@ There are 4 types of command interest used:
 
   The following parameters are used in the Delete command:
 
-  - `repo_command_parameter.name`: Data prefix to delete
-  - `repo_command_parameter.start_block_id`: Delete sequential data starting from `start_block_id`. If `start_block_id` is not present, it is set to 0
-  - `repo_command_parameter.end_block_id`: Delete sequential data until `end_block_id`. `end_block_id` is required
+  - `name`: Data prefix to delete
+  - `start_block_id`: Delete sequential data starting from `start_block_id`. If `start_block_id` is not present, it is set to 0
+  - `end_block_id`: Delete sequential data until `end_block_id`. `end_block_id` is required
 
   After NDN-Repo receives a Delete command, it will send back a response carrying a status code, along with a randomly generated `process_id` which identifies this delete process
 
