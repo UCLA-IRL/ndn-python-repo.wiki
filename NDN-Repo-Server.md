@@ -1,4 +1,4 @@
-NDN-Repo server daemon can be starter with systemd, and exposes the following API:
+NDN-Repo server daemon can be started with systemd, and exposes the following API:
 
 ### Insert 
 
