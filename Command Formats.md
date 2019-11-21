@@ -22,3 +22,11 @@ class RepoCommandResponse(TlvModel):
     insert_num = UintField(RepoTypeNumber.INSERT_NUM)
     delete_num = UintField(RepoTypeNumber.DELETE_NUM)
 ```
+
+The status code in RepoCommandResponse has the following definition:
+* 100: The command is OK
+* 200: All the data have been inserted/deleted
+* 300: The insertion/deletion command is in progress
+* 401: The insertion/deletion command is invalidated
+* 403: Malformed Command
+* 404: No such insertion/deletion is in progress
