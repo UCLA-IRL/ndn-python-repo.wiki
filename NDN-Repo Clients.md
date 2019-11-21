@@ -1,5 +1,3 @@
-## Clients
-
 The Client is a logical entity that can communicate commands to the repo for ordinary use, as well as a few other features.
 ### A: Commands
 In particular, the Client can use command interests for the following commands:
@@ -36,7 +34,7 @@ The status codes are listed on the wiki page, and reproduced here for completene
 
 ### D: Overview/Diagram
 
-                            
+​                            
 
                             Commands, files
           +----------+  <---------------------   +--------+
