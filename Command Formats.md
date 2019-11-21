@@ -22,4 +22,3 @@ class RepoCommandResponse(TlvModel):
     insert_num = UintField(RepoTypeNumber.INSERT_NUM)
     delete_num = UintField(RepoTypeNumber.DELETE_NUM)
 ```
-
